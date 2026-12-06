@@ -1,0 +1,187 @@
+{
+  "schema": "graphula/v1",
+  "id": "trading-regime-5y-synthetic",
+  "title": "Synthetic 5-Year Multi-Class Trading Regime Policy (Clean-Room Demo)",
+  "description": "Clean-room synthetic 3-class (buy/hold/sell) risk and signal rulebook with tunable signal weights, volatility halt guard, manual circuit breaker, and explicit outsideScope volatility envelope.",
+  "domain": "quant-risk-synthetic",
+  "params": [
+    { "name": "mean_rev_score", "unit": "score", "min": "-100", "max": "100", "default": "0" },
+    { "name": "trend_score", "unit": "score", "min": "-100", "max": "100", "default": "0" },
+    { "name": "realized_vol_20d", "unit": "pct", "min": "0", "max": "50", "default": "14" },
+    { "name": "band_pos_pct", "unit": "pct", "min": "0", "max": "100", "default": "50" },
+    { "name": "volume_surge_pct", "unit": "pct", "min": "0", "max": "400", "default": "100" },
+    { "name": "rev_weight", "unit": "pct", "min": "0", "max": "100", "default": "50" },
+    { "name": "buy_threshold", "unit": "score", "min": "10", "max": "80", "default": "40" },
+    { "name": "sell_threshold", "unit": "score", "min": "-80", "max": "-10", "default": "-40" },
+    { "name": "vol_halt_cutoff", "unit": "pct", "min": "15", "max": "35", "default": "26" }
+  ],
+  "circumstances": [
+    { "name": "risk_override", "values": ["normal", "circuit_breaker"], "default": "normal" }
+  ],
+  "nodes": [
+    {
+      "id": "vol_envelope_ok",
+      "description": "Checks whether 20-day realized volatility remains within the 35% calibrated operating envelope",
+      "citations": ["trading.synth/v1#vol-envelope"],
+      "expr": {
+        "op": "when",
+        "cond": {
+          "op": "cmp",
+          "cmp": ">",
+          "lhs": { "op": "param", "name": "realized_vol_20d" },
+          "rhs": { "op": "const", "value": "35" }
+        },
+        "then": { "op": "outside_scope", "boundary": "realized_vol_20d>35_regime_envelope" },
+        "else": { "op": "const", "value": "1" }
+      }
+    },
+    {
+      "id": "signal_score",
+      "description": "Tunable exact rational blend of mean-reversion and 20-day trend scores inside the volatility envelope",
+      "citations": ["trading.synth/v1#signal-blend"],
+      "expr": {
+        "op": "when",
+        "cond": {
+          "op": "cmp",
+          "cmp": ">",
+          "lhs": { "op": "param", "name": "realized_vol_20d" },
+          "rhs": { "op": "const", "value": "35" }
+        },
+        "then": { "op": "outside_scope", "boundary": "realized_vol_20d>35_regime_envelope" },
+        "else": {
+          "op": "scale",
+          "factor": "1/100",
+          "expr": {
+            "op": "add",
+            "lhs": {
+              "op": "mul",
+              "lhs": { "op": "param", "name": "rev_weight" },
+              "rhs": { "op": "param", "name": "mean_rev_score" }
+            },
+            "rhs": {
+              "op": "mul",
+              "lhs": {
+                "op": "sub",
+                "lhs": { "op": "const", "value": "100" },
+                "rhs": { "op": "param", "name": "rev_weight" }
+              },
+              "rhs": { "op": "param", "name": "trend_score" }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "risk_tags",
+      "description": "Derived risk flags for manual circuit breaker, volatility guard, 60-day band extremes, and volume surges",
+      "citations": ["trading.synth/v1#risk-tags"],
+      "expr": {
+        "op": "set_union",
+        "args": [
+          {
+            "op": "tag_if",
+            "tag": "circuit_breaker",
+            "cond": { "op": "circumstance_eq", "name": "risk_override", "value": "circuit_breaker" }
+          },
+          {
+            "op": "tag_if",
+            "tag": "vol_guard",
+            "cond": {
+              "op": "cmp",
+              "cmp": ">=",
+              "lhs": { "op": "param", "name": "realized_vol_20d" },
+              "rhs": { "op": "param", "name": "vol_halt_cutoff" }
+            }
+          },
+          {
+            "op": "tag_if",
+            "tag": "oversold_edge",
+            "cond": {
+              "op": "cmp",
+              "cmp": "<=",
+              "lhs": { "op": "param", "name": "band_pos_pct" },
+              "rhs": { "op": "const", "value": "15" }
+            }
+          },
+          {
+            "op": "tag_if",
+            "tag": "overbought_edge",
+            "cond": {
+              "op": "cmp",
+              "cmp": ">=",
+              "lhs": { "op": "param", "name": "band_pos_pct" },
+              "rhs": { "op": "const", "value": "85" }
+            }
+          },
+          {
+            "op": "tag_if",
+            "tag": "volume_spike",
+            "cond": {
+              "op": "cmp",
+              "cmp": ">=",
+              "lhs": { "op": "param", "name": "volume_surge_pct" },
+              "rhs": { "op": "const", "value": "180" }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "verdict",
+      "description": "Ordered 3-class decision (buy/hold/sell) gated by regime envelope, manual circuit breaker, and volatility halt",
+      "citations": ["trading.synth/v1#verdict"],
+      "expr": {
+        "op": "first_match",
+        "label": "verdict",
+        "cases": [
+          {
+            "name": "vol_envelope_breach",
+            "cond": {
+              "op": "cmp",
+              "cmp": ">",
+              "lhs": { "op": "param", "name": "realized_vol_20d" },
+              "rhs": { "op": "const", "value": "35" }
+            },
+            "then": { "op": "outside_scope", "boundary": "realized_vol_20d>35_regime_envelope" }
+          },
+          {
+            "name": "manual_circuit_breaker",
+            "cond": { "op": "circumstance_eq", "name": "risk_override", "value": "circuit_breaker" },
+            "then": { "op": "sym", "value": "hold" }
+          },
+          {
+            "name": "volatility_halt_hold",
+            "cond": {
+              "op": "cmp",
+              "cmp": ">=",
+              "lhs": { "op": "param", "name": "realized_vol_20d" },
+              "rhs": { "op": "param", "name": "vol_halt_cutoff" }
+            },
+            "then": { "op": "sym", "value": "hold" }
+          },
+          {
+            "name": "buy_signal",
+            "cond": {
+              "op": "cmp",
+              "cmp": ">=",
+              "lhs": { "op": "ref", "node": "signal_score" },
+              "rhs": { "op": "param", "name": "buy_threshold" }
+            },
+            "then": { "op": "sym", "value": "buy" }
+          },
+          {
+            "name": "sell_signal",
+            "cond": {
+              "op": "cmp",
+              "cmp": "<=",
+              "lhs": { "op": "ref", "node": "signal_score" },
+              "rhs": { "op": "param", "name": "sell_threshold" }
+            },
+            "then": { "op": "sym", "value": "sell" }
+          }
+        ],
+        "default": { "op": "sym", "value": "hold" }
+      }
+    }
+  ]
+}
