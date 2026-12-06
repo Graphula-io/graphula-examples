@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="278" viewBox="0 0 820 278" fill="none">
+  <line x1="0" y1="0.75" x2="820" y2="0.75" stroke="#18181b" stroke-opacity="0.72" stroke-width="1.5"/>
+  <rect x="0" y="0" width="32" height="2" fill="#0284c7"/>
+  <text x="0.0" y="24" text-anchor="start" fill="#71717a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">PACK</text>
+  <text x="225.0" y="24" text-anchor="start" fill="#71717a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">GRAPHS</text>
+  <text x="324.0" y="24" text-anchor="start" fill="#71717a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">KEY VERIFIED PROOF</text>
+  <text x="820.0" y="24" text-anchor="end" fill="#71717a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">GATE</text>
+  <line x1="0" y1="35.5" x2="820" y2="35.5" stroke="#c8bfb0" stroke-width="1"/>
+  <text x="0.0" y="62" text-anchor="start" fill="#18181b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">trading-regime-5y</text>
+  <text x="225.0" y="62" text-anchor="start" fill="#18181b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">1</text>
+  <text x="324.0" y="62" text-anchor="start" fill="#18181b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">83,449-cell tune2d, 2025 H1 264/595 outsideScope, flip2d</text>
+  <rect x="752.5" y="47.5" width="67" height="21" rx="10.5" fill="#f4f1ea" stroke="#ddd6c8"/>
+  <text x="786.0" y="62" text-anchor="middle" fill="#0d9488" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">PASS</text>
+  <line x1="0" y1="78.5" x2="820" y2="78.5" stroke="#ddd6c8" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="0.0" y="104" text-anchor="start" fill="#18181b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">us-tax-cliffs</text>
+  <text x="225.0" y="104" text-anchor="start" fill="#18181b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">3</text>
+  <text x="324.0" y="104" text-anchor="start" fill="#18181b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Saver's cliff 83275/22, 9-cell atlas2d, 1/50 Roth shift</text>
+  <rect x="752.5" y="89.5" width="67" height="21" rx="10.5" fill="#f4f1ea" stroke="#ddd6c8"/>
+  <text x="786.0" y="104" text-anchor="middle" fill="#0d9488" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">PASS</text>
+  <line x1="0" y1="120.5" x2="820" y2="120.5" stroke="#ddd6c8" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="0.0" y="146" text-anchor="start" fill="#18181b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">brand-impersonation</text>
+  <text x="225.0" y="146" text-anchor="start" fill="#18181b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">2</text>
+  <text x="324.0" y="146" text-anchor="start" fill="#18181b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">1D Pareto wall vs visual_weight F1=1, 22-cell tune2d</text>
+  <rect x="752.5" y="131.5" width="67" height="21" rx="10.5" fill="#f4f1ea" stroke="#ddd6c8"/>
+  <text x="786.0" y="146" text-anchor="middle" fill="#0d9488" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">PASS</text>
+  <line x1="0" y1="162.5" x2="820" y2="162.5" stroke="#ddd6c8" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="0.0" y="188" text-anchor="start" fill="#18181b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">web-categorization</text>
+  <text x="225.0" y="188" text-anchor="start" fill="#18181b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">2</text>
+  <text x="324.0" y="188" text-anchor="start" fill="#18181b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">8-axis rank-axes, blocklist prune, 4/12 batch drift</text>
+  <rect x="752.5" y="173.5" width="67" height="21" rx="10.5" fill="#f4f1ea" stroke="#ddd6c8"/>
+  <text x="786.0" y="188" text-anchor="middle" fill="#0d9488" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">PASS</text>
+  <line x1="0" y1="204.5" x2="820" y2="204.5" stroke="#ddd6c8" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="0.0" y="230" text-anchor="start" fill="#18181b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">derived-categorization</text>
+  <text x="225.0" y="230" text-anchor="start" fill="#18181b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">1</text>
+  <text x="324.0" y="230" text-anchor="start" fill="#18181b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">tag_flips, 10000-area atlas2d, -135/13 vs 135/7 flip2d</text>
+  <rect x="752.5" y="215.5" width="67" height="21" rx="10.5" fill="#f4f1ea" stroke="#ddd6c8"/>
+  <text x="786.0" y="230" text-anchor="middle" fill="#0d9488" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">PASS</text>
+  <line x1="0" y1="246.75" x2="820" y2="246.75" stroke="#18181b" stroke-opacity="0.72" stroke-width="1.5"/>
+  <text x="0" y="268" fill="#71717a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.4">TABLE 1: VERIFIED PACK MATRIX EXECUTED BY SH HACK/CI.SH ON UBUNTU + MACOS</text>
+</svg>

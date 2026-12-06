@@ -1,0 +1,197 @@
+{
+  "palette": "spectral-navy",
+  "light_palette": "warm-paper",
+  "hero": {
+    "eyebrow": "GRAPHULA-IO  ·  APACHE-2.0  ·  SHOWCASE PACKS",
+    "headline": [
+      "Clean-room domain packs",
+      "for exact rule geometry."
+    ],
+    "subtitle": "Five reproducible graphula/v1 showcases proving exact cliffs, 2D polygons, counterfactual flips, and continuous tuning.",
+    "chips": [
+      { "label": "5 Verified Packs", "accent": "cyan" },
+      { "label": "9 graphula/v1 Graphs", "accent": "blue" },
+      { "label": "100% Synthetic", "accent": "teal" }
+    ],
+    "schematic": {
+      "title": "SHOWCASE GATE",
+      "left": { "title": "PACKS", "sub": "9 JSON graphs" },
+      "center": { "title": "GRAPHULA", "sub1": "i128 rational", "sub2": "zero floats" },
+      "right": { "title": "VERIFY", "sub": "5 CI suites" },
+      "status": "sh hack/ci.sh  ·  ubuntu + macOS",
+      "status_accent": "teal",
+      "status_pulse": true
+    }
+  },
+  "nav": [
+    { "label": "Showcase Packs", "url": "#showcase-packs", "accent": "cyan" },
+    { "label": "Verification Matrix", "url": "#verification-matrix", "accent": "blue" },
+    { "label": "Quick Start", "url": "#quick-start", "accent": "teal" },
+    { "label": "Core Engine", "url": "https://github.com/Graphula-io/graphula", "accent": "violet" },
+    { "label": "Live Demos", "url": "https://graphula-io.github.io/graphula/", "accent": "amber" }
+  ],
+  "stats": {
+    "eyebrow": "VERIFIED ON UBUNTU + MACOS  ·  sh hack/ci.sh",
+    "items": [
+      {
+        "label": "DOMAIN PACKS",
+        "value": "5",
+        "detail": "9 graphula/v1 graphs",
+        "accent": "cyan"
+      },
+      {
+        "label": "2D TUNING",
+        "value": "83,449",
+        "detail": "Exact convex polygons",
+        "accent": "amber"
+      },
+      {
+        "label": "PARETO BREAK",
+        "value": "F1 = 1",
+        "detail": "visual_weight > 16300/231",
+        "accent": "teal"
+      },
+      {
+        "label": "REGIME SHIFT",
+        "value": "264 / 595",
+        "detail": "2025 H1 outsideScope",
+        "accent": "violet"
+      }
+    ]
+  },
+  "blocks": {
+    "flagship-trading": {
+      "type": "feature",
+      "eyebrow": "FLAGSHIP SHOWCASE  ·  5-YEAR MULTI-TICKER RULEBOOK",
+      "cta": "OPEN PACK ↗",
+      "url": "examples/trading-regime-5y/README.md",
+      "title": "5-year synthetic trading policy: 83,449 exact 2D polygons & honest refusal",
+      "lead": "Evaluates 6,320 fictional daily bars across 10-day purged splits without grid search or floating-point drift.",
+      "lead_emphasis": "Recovers exact optimal (rev_weight, buy_threshold) polygons and refuses 2025 vol shocks as outsideScope.",
+      "pillars": [
+        {
+          "label": "01  2D POLYTOPES",
+          "accent": "cyan",
+          "lines": [
+            "83,449 exact convex cells",
+            "conserving area 7000 on",
+            "1,260-bar calib_2024."
+          ]
+        },
+        {
+          "label": "02  EXACT F1 OPT",
+          "accent": "teal",
+          "lines": [
+            "tune2d hits 109/247 F1",
+            "(44.13% on calib_2024);",
+            "1D tune hits 33.75% F1."
+          ]
+        },
+        {
+          "label": "03  REGIME SHIFT",
+          "accent": "amber",
+          "lines": [
+            "Auto-refuses 44.4% of",
+            "2025 H1 (264/595) when",
+            "vol exceeds 35 limit."
+          ]
+        },
+        {
+          "label": "04  COUNTERFACTUAL",
+          "accent": "violet",
+          "lines": [
+            "Proves +2.5 vol halt vs",
+            "-3.75 score flip and",
+            "circuit-breaker lock."
+          ]
+        }
+      ]
+    },
+    "core-pack-cards": {
+      "type": "cards",
+      "cards": [
+        {
+          "slug": "us-tax-cliffs",
+          "eyebrow": "TAX & PARITY  ·  3 GRAPHS",
+          "title": "us-tax-cliffs",
+          "url": "examples/us-tax-cliffs/README.md",
+          "accent": "cyan",
+          "lines": "Jumps disconnected Saver's Credit cliff (83275/22), solves 9-polygon atlas2d, 1/50 Roth transition, and IRC parity.",
+          "footer": "OPTIMIZE  ·  ATLAS2D  ·  TRANSITION"
+        },
+        {
+          "slug": "brand-impersonation",
+          "eyebrow": "DETECTION & TUNING  ·  2 GRAPHS",
+          "title": "brand-impersonation",
+          "url": "examples/brand-impersonation/README.md",
+          "accent": "violet",
+          "lines": "Proves a 1D threshold Pareto wall, breaks it to F1 = 1 via visual_weight, and solves exact 22-polygon tune2d.",
+          "footer": "CALIBRATE  ·  TUNE  ·  TUNE2D  ·  EXPLAIN"
+        },
+        {
+          "slug": "web-categorization",
+          "eyebrow": "8-SIGNAL POLICY  ·  2 GRAPHS",
+          "title": "web-categorization",
+          "url": "examples/web-categorization/README.md",
+          "accent": "blue",
+          "lines": "Ranks 8 signals via rank-axes, proves blocklist pruning, solves --step 1 flip2d, and audits v1->v2 drift.",
+          "footer": "RANK-AXES  ·  FLIP2D  ·  BATCH"
+        },
+        {
+          "slug": "derived-categorization",
+          "eyebrow": "TAGS & FLIPS  ·  1 GRAPH",
+          "title": "derived-categorization",
+          "url": "examples/derived-categorization/README.md",
+          "accent": "teal",
+          "lines": "Typed Sym/Set discretization with tag_flips, override pruning, 10000-area atlas2d, and 1:1 vs 3:1 flip2d.",
+          "footer": "ATLAS  ·  DIFF  ·  WEIGHTED FLIP2D"
+        }
+      ]
+    },
+    "catalog-table": {
+      "type": "table",
+      "variant": "booktabs",
+      "caption": "TABLE 1: VERIFIED PACK MATRIX EXECUTED BY SH HACK/CI.SH ON UBUNTU + MACOS",
+      "copy_fallback": false,
+      "columns": [
+        { "label": "Pack", "style": "mono" },
+        { "label": "Graphs", "style": "mono" },
+        { "label": "Key Verified Proof", "style": "sans" },
+        { "label": "Gate", "align": "right", "style": "status" }
+      ],
+      "rows": [
+        ["trading-regime-5y", "1", "83,449-cell tune2d, 2025 H1 264/595 outsideScope, flip2d", { "text": "PASS", "accent": "teal", "badge": true }],
+        ["us-tax-cliffs", "3", "Saver's cliff 83275/22, 9-cell atlas2d, 1/50 Roth shift", { "text": "PASS", "accent": "teal", "badge": true }],
+        ["brand-impersonation", "2", "1D Pareto wall vs visual_weight F1=1, 22-cell tune2d", { "text": "PASS", "accent": "teal", "badge": true }],
+        ["web-categorization", "2", "8-axis rank-axes, blocklist prune, 4/12 batch drift", { "text": "PASS", "accent": "teal", "badge": true }],
+        ["derived-categorization", "1", "tag_flips, 10000-area atlas2d, -135/13 vs 135/7 flip2d", { "text": "PASS", "accent": "teal", "badge": true }]
+      ]
+    },
+    "verify-terminal": {
+      "type": "code",
+      "variant": "terminal",
+      "title": "sh · single verification gate",
+      "status": "EXIT 0 · VERIFIED",
+      "status_accent": "teal",
+      "caption": "SESSION 1: VALIDATE ALL 9 GRAPHS AND RUN ALL 5 OFFLINE VERIFICATION SUITES",
+      "copy_fallback": true,
+      "entries": [
+        { "kind": "cmd", "text": "GRAPHULA_BIN=../graphula/target/release/graphula sh hack/ci.sh", "note": "all packs" },
+        { "kind": "out", "marker": "✓", "accent": "cyan", "text": "validated 9 example graph(s) (graphula/v1, exact i128 rationals)", "right": "9 / 9" },
+        { "kind": "out", "marker": "✓", "accent": "teal", "text": "passed 5 verification suite(s) + zero-CDN HTML & negative checks", "right": "5 / 5" },
+        { "kind": "out", "marker": "✓", "accent": "violet", "text": "workflow hygiene, zero .drawio/.mmd, and DCO sign-off verified", "right": "GREEN" }
+      ]
+    },
+    "synthetic-notice": {
+      "type": "callout",
+      "variant": "rule",
+      "kind": "note",
+      "title": "100% clean-room synthetic data and zero external runtime dependencies",
+      "lines": "Every pack ships fictional fixtures and offline verification (POSIX sh + stdlib Python); repo visuals use static SVGs only.",
+      "cta": "CONTRIBUTING ↗",
+      "url": "CONTRIBUTING.md"
+    }
+  },
+  "attribution": false,
+  "divider": true
+}
