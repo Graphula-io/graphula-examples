@@ -1,18 +1,18 @@
 <!-- markframe:start -->
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"/><img src="./assets/hero.svg" width="100%" alt="Clean-room domain packs for exact rule geometry."/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"/><img src="./assets/hero.svg" width="100%" alt="Clean-room domain packs for exact rule geometry."/></picture>
 </p>
 
 <p align="center">
-  <a href="#showcase-packs"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/nav-showcase-packs-light.svg"/><img src="./assets/nav-showcase-packs.svg" alt="Showcase Packs"/></picture></a>&nbsp;
-  <a href="#verification-matrix"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/nav-verification-matrix-light.svg"/><img src="./assets/nav-verification-matrix.svg" alt="Verification Matrix"/></picture></a>&nbsp;
-  <a href="#quick-start"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/nav-quick-start-light.svg"/><img src="./assets/nav-quick-start.svg" alt="Quick Start"/></picture></a>&nbsp;
-  <a href="https://github.com/Graphula-io/graphula"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/nav-core-engine-light.svg"/><img src="./assets/nav-core-engine.svg" alt="Core Engine"/></picture></a>&nbsp;
-  <a href="https://graphula-io.github.io/graphula/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/nav-live-demos-light.svg"/><img src="./assets/nav-live-demos.svg" alt="Live Demos"/></picture></a>
+  <a href="#showcase-packs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-showcase-packs.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/nav-showcase-packs-light.svg"/><img src="./assets/nav-showcase-packs.svg" alt="Showcase Packs"/></picture></a>&nbsp;
+  <a href="#verification-matrix"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-verification-matrix.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/nav-verification-matrix-light.svg"/><img src="./assets/nav-verification-matrix.svg" alt="Verification Matrix"/></picture></a>&nbsp;
+  <a href="#quick-start"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-quick-start.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/nav-quick-start-light.svg"/><img src="./assets/nav-quick-start.svg" alt="Quick Start"/></picture></a>&nbsp;
+  <a href="https://github.com/Graphula-io/graphula"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-core-engine.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/nav-core-engine-light.svg"/><img src="./assets/nav-core-engine.svg" alt="Core Engine"/></picture></a>&nbsp;
+  <a href="https://graphula-io.github.io/graphula/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-live-demos.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/nav-live-demos-light.svg"/><img src="./assets/nav-live-demos.svg" alt="Live Demos"/></picture></a>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"/><img src="./assets/stats.svg" width="100%" alt="VERIFIED ON UBUNTU + MACOS · sh hack/ci.sh -- DOMAIN PACKS: 5, 2D TUNING: 83,449, PARETO BREAK: F1 = 1, REGIME SHIFT: 264 / 595"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"/><img src="./assets/stats.svg" width="100%" alt="VERIFIED ON UBUNTU + MACOS · sh hack/ci.sh -- DOMAIN PACKS: 5, 2D TUNING: 83,449, PARETO BREAK: F1 = 1, REGIME SHIFT: 264 / 595"/></picture>
 </p>
 
 ---
@@ -25,7 +25,7 @@ This repository keeps `Graphula-io/graphula` core focused on the exact rational 
 <!-- markframe:block:synthetic-notice:start -->
 <p align="center">
   <a href="CONTRIBUTING.md">
-    <picture><source media="(prefers-color-scheme: light)" srcset="./assets/callout-synthetic-notice-light.svg"/><img src="./assets/callout-synthetic-notice.svg" width="100%" alt="NOTE: 100% clean-room synthetic data and zero external runtime dependencies"/></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/callout-synthetic-notice.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/callout-synthetic-notice-light.svg"/><img src="./assets/callout-synthetic-notice.svg" width="100%" alt="NOTE: 100% clean-room synthetic data and zero external runtime dependencies"/></picture>
   </a>
 </p>
 <!-- markframe:block:synthetic-notice:end -->
@@ -35,18 +35,18 @@ This repository keeps `Graphula-io/graphula` core focused on the exact rational 
 <!-- markframe:block:flagship-trading:start -->
 <p align="center">
   <a href="examples/trading-regime-5y/README.md">
-    <picture><source media="(prefers-color-scheme: light)" srcset="./assets/feature-flagship-trading-light.svg"/><img src="./assets/feature-flagship-trading.svg" width="100%" alt="5-year synthetic trading policy: 83,449 exact 2D polygons &amp; honest refusal"/></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/feature-flagship-trading.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/feature-flagship-trading-light.svg"/><img src="./assets/feature-flagship-trading.svg" width="100%" alt="5-year synthetic trading policy: 83,449 exact 2D polygons &amp; honest refusal"/></picture>
   </a>
 </p>
 <!-- markframe:block:flagship-trading:end -->
 
 <!-- markframe:block:core-pack-cards:start -->
 <p align="center">
-  <a href="examples/us-tax-cliffs/README.md"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-core-pack-cards-us-tax-cliffs-light.svg"/><img src="./assets/card-core-pack-cards-us-tax-cliffs.svg" width="48.8%" alt="us-tax-cliffs"/></picture></a>&nbsp;
-  <a href="examples/brand-impersonation/README.md"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-core-pack-cards-brand-impersonation-light.svg"/><img src="./assets/card-core-pack-cards-brand-impersonation.svg" width="48.8%" alt="brand-impersonation"/></picture></a>
+  <a href="examples/us-tax-cliffs/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-core-pack-cards-us-tax-cliffs.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/card-core-pack-cards-us-tax-cliffs-light.svg"/><img src="./assets/card-core-pack-cards-us-tax-cliffs.svg" width="48.8%" alt="us-tax-cliffs"/></picture></a>&nbsp;
+  <a href="examples/brand-impersonation/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-core-pack-cards-brand-impersonation.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/card-core-pack-cards-brand-impersonation-light.svg"/><img src="./assets/card-core-pack-cards-brand-impersonation.svg" width="48.8%" alt="brand-impersonation"/></picture></a>
   <br/>
-  <a href="examples/web-categorization/README.md"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-core-pack-cards-web-categorization-light.svg"/><img src="./assets/card-core-pack-cards-web-categorization.svg" width="48.8%" alt="web-categorization"/></picture></a>&nbsp;
-  <a href="examples/derived-categorization/README.md"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-core-pack-cards-derived-categorization-light.svg"/><img src="./assets/card-core-pack-cards-derived-categorization.svg" width="48.8%" alt="derived-categorization"/></picture></a>
+  <a href="examples/web-categorization/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-core-pack-cards-web-categorization.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/card-core-pack-cards-web-categorization-light.svg"/><img src="./assets/card-core-pack-cards-web-categorization.svg" width="48.8%" alt="web-categorization"/></picture></a>&nbsp;
+  <a href="examples/derived-categorization/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-core-pack-cards-derived-categorization.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/card-core-pack-cards-derived-categorization-light.svg"/><img src="./assets/card-core-pack-cards-derived-categorization.svg" width="48.8%" alt="derived-categorization"/></picture></a>
 </p>
 <!-- markframe:block:core-pack-cards:end -->
 
@@ -54,7 +54,7 @@ This repository keeps `Graphula-io/graphula` core focused on the exact rational 
 
 <!-- markframe:block:catalog-table:start -->
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/table-catalog-table-light.svg"/><img src="./assets/table-catalog-table.svg" width="100%" alt="TABLE 1: VERIFIED PACK MATRIX EXECUTED BY SH HACK/CI.SH ON UBUNTU + MACOS"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/table-catalog-table.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/table-catalog-table-light.svg"/><img src="./assets/table-catalog-table.svg" width="100%" alt="TABLE 1: VERIFIED PACK MATRIX EXECUTED BY SH HACK/CI.SH ON UBUNTU + MACOS"/></picture>
 </p>
 <!-- markframe:block:catalog-table:end -->
 
@@ -72,7 +72,7 @@ Build the [`Graphula-io/graphula`](https://github.com/Graphula-io/graphula) CLI 
 
 <!-- markframe:block:verify-terminal:start -->
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/code-verify-terminal-light.svg"/><img src="./assets/code-verify-terminal.svg" width="100%" alt="SESSION 1: VALIDATE ALL 9 GRAPHS AND RUN ALL 5 OFFLINE VERIFICATION SUITES"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/code-verify-terminal.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/code-verify-terminal-light.svg"/><img src="./assets/code-verify-terminal.svg" width="100%" alt="SESSION 1: VALIDATE ALL 9 GRAPHS AND RUN ALL 5 OFFLINE VERIFICATION SUITES"/></picture>
 </p>
 
 <details>
