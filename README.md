@@ -1,26 +1,89 @@
-# Graphula Examples
+<!-- markframe:start -->
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"/><img src="./assets/hero.svg" width="100%" alt="Clean-room domain packs for exact rule geometry."/></picture>
+</p>
 
-Clean-room synthetic domain packs, CLI walkthroughs, and reproducible showcases built on [`Graphula-io/graphula`](https://github.com/Graphula-io/graphula).
+<p align="center">
+  <a href="#showcase-packs"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/nav-showcase-packs-light.svg"/><img src="./assets/nav-showcase-packs.svg" alt="Showcase Packs"/></picture></a>&nbsp;
+  <a href="#verification-matrix"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/nav-verification-matrix-light.svg"/><img src="./assets/nav-verification-matrix.svg" alt="Verification Matrix"/></picture></a>&nbsp;
+  <a href="#quick-start"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/nav-quick-start-light.svg"/><img src="./assets/nav-quick-start.svg" alt="Quick Start"/></picture></a>&nbsp;
+  <a href="https://github.com/Graphula-io/graphula"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/nav-core-engine-light.svg"/><img src="./assets/nav-core-engine.svg" alt="Core Engine"/></picture></a>&nbsp;
+  <a href="https://graphula-io.github.io/graphula/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/nav-live-demos-light.svg"/><img src="./assets/nav-live-demos.svg" alt="Live Demos"/></picture></a>
+</p>
 
-This repository keeps `Graphula-io/graphula` core focused on the exact rational geometry engine while giving community contributors and users a dedicated home for domain packs, calibration demos, and counterfactual walkthroughs.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"/><img src="./assets/stats.svg" width="100%" alt="VERIFIED ON UBUNTU + MACOS · sh hack/ci.sh -- DOMAIN PACKS: 5, 2D TUNING: 83,449, PARETO BREAK: F1 = 1, REGIME SHIFT: 264 / 595"/></picture>
+</p>
 
-## Examples
+---
+<!-- markframe:end -->
 
-| Pack | Domain & Concepts Demonstrated | Entrypoint |
-|---|---|---|
-| [`us-tax-cliffs`](examples/us-tax-cliffs/) | Synthetic 2024/2025 U.S. federal tax schedules & IRC dual-basis parity: hard Saver's Credit cliff jump, 1D/2D non-convex constrained optimization, 9-polygon `atlas2d`, multi-period `transition` (`1/50` Roth flip fraction), and 3-valued `unresolved`/`outsideScope` outcomes | [`examples/us-tax-cliffs/README.md`](examples/us-tax-cliffs/README.md) |
-| [`brand-impersonation`](examples/brand-impersonation/) | Synthetic 6-signal brand-lookalike detector: ground-truth `calibrate` with branch blame & error forensics, proving a 1D threshold Pareto wall vs. breaking it via continuous `visual_weight` tuning (`F1 = 1`), exact 22-polygon `tune2d`, and plain-English `explain` cards | [`examples/brand-impersonation/README.md`](examples/brand-impersonation/README.md) |
-| [`web-categorization`](examples/web-categorization/) | Synthetic 8-signal URL & content categorization: multi-axis `rank-axes`, complete blocklist cone-of-influence pruning, 2D verified-step counterfactual `flip2d`, deterministic `batch --compare` migration matrix, and continuous v1->v2 `transition` | [`examples/web-categorization/README.md`](examples/web-categorization/README.md) |
-| [`derived-categorization`](examples/derived-categorization/) | Compact clean-room policy graph with derived tag sets (`set_union`/`tag_if`), priority `first_match` override pruning, exact 2D convex-polygon `atlas2d`, and 1D/2D weighted-L1 counterfactual `flip`/`flip2d` | [`examples/derived-categorization/README.md`](examples/derived-categorization/README.md) |
-| [`trading-regime-5y`](examples/trading-regime-5y/) | 5-year synthetic multi-ticker risk & trading rulebook: 3-class `buy`/`hold`/`sell` policy, 10-day purged time splits, exact 2D joint tuning (83,449 convex polygons), 2025 volatility regime-shift detection via `outsideScope`, and exact 1D/2D counterfactual flips | [`examples/trading-regime-5y/README.md`](examples/trading-regime-5y/README.md) |
+**Graphula Examples** hosts clean-room synthetic domain packs, runnable CLI walkthroughs, and deterministic verification suites built on [`Graphula-io/graphula`](https://github.com/Graphula-io/graphula).
+
+This repository keeps `Graphula-io/graphula` core focused on the exact rational geometry engine while giving users and contributors a dedicated home for domain packs, calibration demos, and counterfactual walkthroughs.
+
+<!-- markframe:block:synthetic-notice:start -->
+<p align="center">
+  <a href="CONTRIBUTING.md">
+    <picture><source media="(prefers-color-scheme: light)" srcset="./assets/callout-synthetic-notice-light.svg"/><img src="./assets/callout-synthetic-notice.svg" width="100%" alt="NOTE: 100% clean-room synthetic data and zero external runtime dependencies"/></picture>
+  </a>
+</p>
+<!-- markframe:block:synthetic-notice:end -->
+
+## Showcase Packs
+
+<!-- markframe:block:flagship-trading:start -->
+<p align="center">
+  <a href="examples/trading-regime-5y/README.md">
+    <picture><source media="(prefers-color-scheme: light)" srcset="./assets/feature-flagship-trading-light.svg"/><img src="./assets/feature-flagship-trading.svg" width="100%" alt="5-year synthetic trading policy: 83,449 exact 2D polygons &amp; honest refusal"/></picture>
+  </a>
+</p>
+<!-- markframe:block:flagship-trading:end -->
+
+<!-- markframe:block:core-pack-cards:start -->
+<p align="center">
+  <a href="examples/us-tax-cliffs/README.md"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-core-pack-cards-us-tax-cliffs-light.svg"/><img src="./assets/card-core-pack-cards-us-tax-cliffs.svg" width="48.8%" alt="us-tax-cliffs"/></picture></a>&nbsp;
+  <a href="examples/brand-impersonation/README.md"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-core-pack-cards-brand-impersonation-light.svg"/><img src="./assets/card-core-pack-cards-brand-impersonation.svg" width="48.8%" alt="brand-impersonation"/></picture></a>
+  <br/>
+  <a href="examples/web-categorization/README.md"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-core-pack-cards-web-categorization-light.svg"/><img src="./assets/card-core-pack-cards-web-categorization.svg" width="48.8%" alt="web-categorization"/></picture></a>&nbsp;
+  <a href="examples/derived-categorization/README.md"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-core-pack-cards-derived-categorization-light.svg"/><img src="./assets/card-core-pack-cards-derived-categorization.svg" width="48.8%" alt="derived-categorization"/></picture></a>
+</p>
+<!-- markframe:block:core-pack-cards:end -->
+
+## Verification Matrix
+
+<!-- markframe:block:catalog-table:start -->
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/table-catalog-table-light.svg"/><img src="./assets/table-catalog-table.svg" width="100%" alt="TABLE 1: VERIFIED PACK MATRIX EXECUTED BY SH HACK/CI.SH ON UBUNTU + MACOS"/></picture>
+</p>
+<!-- markframe:block:catalog-table:end -->
+
+Direct links to every pack directory and verification suite:
+
+- [`examples/trading-regime-5y/`](examples/trading-regime-5y/) ([README](examples/trading-regime-5y/README.md) · [`verify.sh`](examples/trading-regime-5y/verify.sh))
+- [`examples/us-tax-cliffs/`](examples/us-tax-cliffs/) ([README](examples/us-tax-cliffs/README.md) · [`verify.sh`](examples/us-tax-cliffs/verify.sh))
+- [`examples/brand-impersonation/`](examples/brand-impersonation/) ([README](examples/brand-impersonation/README.md) · [`verify.sh`](examples/brand-impersonation/verify.sh))
+- [`examples/web-categorization/`](examples/web-categorization/) ([README](examples/web-categorization/README.md) · [`verify.sh`](examples/web-categorization/verify.sh))
+- [`examples/derived-categorization/`](examples/derived-categorization/) ([README](examples/derived-categorization/README.md) · [`verify.sh`](examples/derived-categorization/verify.sh))
 
 ## Quick Start
 
 Build the [`Graphula-io/graphula`](https://github.com/Graphula-io/graphula) CLI once, then run the single verification gate:
 
-```sh
-GRAPHULA_BIN=/path/to/graphula sh hack/ci.sh
+<!-- markframe:block:verify-terminal:start -->
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/code-verify-terminal-light.svg"/><img src="./assets/code-verify-terminal.svg" width="100%" alt="SESSION 1: VALIDATE ALL 9 GRAPHS AND RUN ALL 5 OFFLINE VERIFICATION SUITES"/></picture>
+</p>
+
+<details>
+<summary>Copy runnable commands</summary>
+
+```bash
+GRAPHULA_BIN=../graphula/target/release/graphula sh hack/ci.sh
 ```
+
+</details>
+<!-- markframe:block:verify-terminal:end -->
 
 If `graphula-examples` sits beside a checkout of `graphula`, `sh hack/ci.sh` resolves `../graphula/target/release/graphula` (or `debug/graphula`) automatically.
 
@@ -35,4 +98,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for commit, DCO, and review rules.
 
 ## License
 
-Apache-2.0 — see [LICENSE](LICENSE) and [NOTICE](NOTICE).
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
