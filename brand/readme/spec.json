@@ -2,11 +2,18 @@
   "palette": "spectral-navy",
   "light_palette": "warm-paper",
   "hero": {
+    "mark": {
+      "svg_file": "../../assets/logo-mark.svg",
+      "preserve_colors": true,
+      "full_bleed": true
+    },
+    "wordmark": "Graphula Examples",
     "eyebrow": "GRAPHULA-IO  ·  APACHE-2.0  ·  SHOWCASE PACKS",
     "headline": [
       "Clean-room domain packs",
       "for exact rule geometry."
     ],
+    "headline_second_accent": "cyan",
     "subtitle": "Five reproducible graphula/v1 showcases proving exact cliffs, 2D polygons, counterfactual flips, and continuous tuning.",
     "chips": [
       { "label": "5 Verified Packs", "accent": "cyan" },

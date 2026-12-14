@@ -1,6 +1,6 @@
 <!-- markframe:start -->
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"/><img src="./assets/hero.svg" width="100%" alt="Clean-room domain packs for exact rule geometry."/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"/><img src="./assets/hero.svg" width="100%" alt="Graphula Examples -- Clean-room domain packs for exact rule geometry."/></picture>
 </p>
 
 <p align="center">
